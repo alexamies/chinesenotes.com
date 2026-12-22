@@ -39788,7 +39788,7 @@
 39788	孔门	孔門	kǒng mén	Confucius' school	proper noun	\N	\N	历史	History	儒家	Confucianism	\N	\N	\N	39788
 39789	昺	\N	bǐng	bright; glorious	adjective	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	\N	39789
 39790	古今	\N	gǔ jīn	then and now; ancient and modern	set phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '古今'; Guoyu '古今')	39790
-39791	玄学	玄學	xuán xué	Metaphysical School	proper noun	\N	\N	历史	History	中国	China	\N	\N	See 魏晋玄学 (Wikipedia '魏晉玄學')	39791
+39791	玄学	玄學	xuán xué	xuanxue; metaphysical learning	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	A genre of Taoist literature on metaphysical speculation; see also 魏晋玄学 (Rouzer 2017, p. 244; Wikipedia '魏晉玄學')	39791
 39792	四学	四學	sì xué	the Four Studies	proper noun	\N	\N	历史	History	中国	China	\N	\N	Coined by Emperor Wen of Liu Song 宋文帝, namely: Confucianism 儒学 Xuanxue 玄学, history 史学, and literature 文学	39792
 39793	文学传	文學傳	wénxué zhuàn	Biographies of Literary Figures	proper noun	\N	\N	历史	History	中国	China	\N	\N	A section on the biographies of notable writers, as recorded in the official histories	39793
 39794	上流	\N	shàngliú	upper class; higher grade	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	\N	39794
@@ -77155,7 +77155,7 @@
 77155	中人	\N	zhōng rén	a person of medium income	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '中人' 2)	68682
 77156	中人	\N	zhōng rén	a trusted or favorite person	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '中人' 3)	68682
 77157	静修	靜修	jìng xiū	to cultivate through meditation	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Guoyu '靜修')	77157
-77158	静修	靜修	jìng xiū	Hesychasm	proper noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	a mystical tradition in the Eastern Orthodox Church (Wikipedia '静修')	77157
+77158	静修	靜修	jìng xiū	Hesychasm	proper noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	A mystical tradition in the Eastern Orthodox Church (Wikipedia '静修')	77157
 77159	私田	\N	sītián	privately cultivated land	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Guoyu '私田' 1)	77159
 77160	私田	\N	sītián	privately cultivated land in a well-field	noun	\N	\N	历史	History	中国	China	\N	\N	The outer eight plots in a system of nine plots in a 井田 well-field system(Guoyu '私田' 2; Wikipedia '井田制')	77159
 77161	宗教研究	\N	zōngjiāo yánjiū	religious studies	noun	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	See 宗教学	77161
@@ -77355,9 +77355,9 @@
 77355	系统理论	系統理論	xìtǒng lǐlùn	systems theory	noun	学科	Discipline	现代汉语	Modern Chinese	\N	\N	\N	\N	Same as 系统科学 (Wikipedia '系统科学')	77355
 77356	系统科学	系統科學	xìtǒng kēxué	systems theory	noun	学科	Discipline	现代汉语	Modern Chinese	\N	\N	\N	\N	(Wikipedia '系统科学')	77356
 77357	胡萝卜	胡蘿蔔	húluóbó	carrot	noun	蔬菜	Vegetable	现代汉语	Modern Chinese	\N	\N	\N	\N	(Wikipedia '胡萝卜')	77357
-77358	星洲	\N	xīngzhōu	Singapore	proper noun	国家	Country	文言文	Literary Chinese	\N	Asia	\N	\N	Old writing of 新加坡 (Wikipedia '星洲')	77358
+77358	星洲	\N	xīngzhōu	Singapore	proper noun	国家	Country	现代汉语	Modern Chinese	\N	\N	\N	\N	Old writing of 新加坡 (Wikipedia '星洲')	77358
 77359	文化霸权	文化霸權	wénhuà bàquán	cultural hegemony	set phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Wikipedia '文化霸权')	77359
-77360	魏晋玄学	魏晉玄學	wèijìn xuánxué	Wei-Jin Xuanxue	proper noun	\N	\N	历史	History	中国	China	\N	\N	Wei and Jin philosophical school amalgamating Daoist and Confucian ideals; translation of metaphysics (Wikipedia '魏晉玄學')	77360
+77360	魏晋玄学	魏晉玄學	wèi jìn xuánxué	Wei-Jin xuanxue	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	Wei and Jin philosophical school amalgamating Daoist and Confucian ideals; translation of metaphysics (Rouzer 2017, p. 244-245; Wikipedia '魏晉玄學')	77360
 77361	宗教战争	宗教戰爭	zōngjiāozhànzhēng	religious war; holy war	set phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(Wikipedia '宗教战争')	77361
 77362	中国民族	中國民族	zhōngguó mínzú	the Chinese people	set phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	See 中华民族	77362
 77363	自然淘汰	\N	zìrán táotài	natural selection	noun	\N	\N	现代汉语	Modern Chinese	生物学	Biology	\N	\N	See 自然选择 (Guoyu '自然淘汰')	77363
@@ -164744,9 +164744,9 @@
 164744	贤愚不分	賢愚不分	xián yú bù fēn	no distinction between the worthy and the foolish	set phrase	\N	\N	成语	Idiom	\N	\N	\N	\N	(Guoyu '賢愚不分')	164744
 164745	高清电视	高清電視	gāoqīng diànshì	high definition television (HDTV)	set phrase	\N	\N	现代汉语	Modern Chinese	\N	\N	\N	\N	(CC-CEDICT '高清電視')	164745
 164746	黏着性	黏著性	niánzhuóxìng	agglutinative	noun	\N	\N	语言学	Linguistics	\N	\N	\N	\N	In linguistics, a characteristic of Altaic languages (CC-CEDICT '黏著性')	164746
-164747	大化	\N	dàhuà	change	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 变化 (Guoyu '大化' 1)	164747
-164748	大化	\N	dàhuà	fundamental transformation	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '大化' 2)	164747
-164749	大化	\N	dàhuà	a turning point in life	noun	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '大化' 3)	164747
+164747	大化	\N	dà huà	change	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	In the sense of 变化 (Guoyu '大化' 1)	164747
+164748	大化	\N	dà huà	fundamental transformation	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '大化' 2)	164747
+164749	大化	\N	dà huà	a turning point in life	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '大化' 3)	164747
 164750	萨尔浒之战	薩爾滸之戰	sàěr hǔ zhī zhàn	Battle of Sarhu	proper noun	\N	\N	历史	History	中国	China	\N	\N	In 1619, in which the Manchus under Nurhaci 努尔哈赤 crushed four Ming armies (CC-CEDICT '薩爾滸之戰')	164750
 164751	不喜	\N	bùxǐ	not happy; not especially joyful	verb	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '不喜')	164751
 164752	蟒袍	\N	mǎngpáo	official robe	noun	人	Person	历史	History	中国	China	\N	\N	Worn by ministers during the Ming and Qing (CC-CEDICT '蟒袍')	164752
@@ -169750,3 +169750,5 @@
 169750	毛诗序	毛詩序	máo shī xù	Mao shi xu	proper noun	\N	\N	文学	Literature	中国	China	\N	\N	See 大序 (Wikipedia '序')	169750
 169751	尺锦	尺錦	chǐ jǐn	a foot of brocade	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	May also refer to a short but elegant poem (Guoyu '尺錦'; Mathews 1931 '尺錦', p. 144)	169751
 169752	诗大序	\N	shī dà xù	Great Preface to the Book of Odes	proper noun	\N	\N	文学	Literature	中国	China	\N	\N	See 大序 (Baike '大序)	169752
+169753	尺铁	尺鐵	chǐ tiě	a short weapon	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	(Guoyu '尺鐵'; Mathews 1931 '尺鐵', p. 144)	169753
+169754	大化	\N	dà huà	great transformation	phrase	\N	\N	文言文	Literary Chinese	\N	\N	\N	\N	The Taoist concept of myriad changes and transformations continuously ongoing throughout the universe, as used in the poem 形影神 ”Substance, Shadow, and Spirit” by Tao Qian 陶潜 (Chien and Hinton 2016, p. 44)	164747
